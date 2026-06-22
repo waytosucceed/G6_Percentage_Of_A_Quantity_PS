@@ -1,0 +1,169 @@
+{
+  "heading": "G6_Percentage Of A Quantity",
+  "topics": [
+    {
+      "heading": "Percentage Of A Quantity",
+      "questions": [
+       
+     {
+    "questionNo": 1,
+    "question": ["Student A claims that 15% of $400 is $50.<br> Student B claims that 15% of $400 is $60.<br> Who is correct?"],
+    "options": [
+      { "text": "Only Student A" },
+      { "text": "Only Student B" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": ["Student A claims that 22% of 900 is 198.<br> Student B claims that 22% of 900 is 200.<br> Who is correct?"],
+    "options": [
+      { "text": "Only Student A" },
+      { "text": "Only Student B" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Student A claims that 12% of 2 kg is 240 g.<br> Student B claims that 12% of 2 kg is 24 g.<br> Who is correct?"],
+    "options": [
+      { "text": "Only Student A" },
+      { "text": "Only Student B" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Compute 16% of $500."],
+    "options": [
+      { "text": "$8" },
+      { "text": "$80" },
+      { "text": "$0.8" },
+      { "text": "$0.08" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Work out 9.5% of 400 m."],
+    "options": [
+      { "text": "36 m" },
+      { "text": "37 m" },
+      { "text": "38 m" },
+      { "text": "39 m" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Work out ",{
+                        "fraction": {
+                            "whole": "40",
+                            "numerator": 1,
+                            "denominator": 2
+                        }
+                    },"% of 600 ml."],
+    "options": [
+      { "text": "240 ml" },
+      { "text": "243 ml" },
+      { "text": "245 ml" },
+      { "text": "247 ml" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Determine ",{
+                        "fraction": {
+                            "whole": "66",
+                            "numerator": 2,
+                            "denominator": 3
+                        }
+                    },"% of 1200 g."],
+    "options": [
+      { "text": "780 g" },
+      { "text": "790 g" },
+      { "text": "800 g" },
+      { "text": "810 g" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": ["_____ is 400% of $25."],
+    "options": [
+      { "text": "$95" },
+      { "text": "$100" },
+      { "text": "$105" },
+      { "text": "$110" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["_____ is 175% of 800 g."],
+    "options": [
+      { "text": "0.14 g" },
+      { "text": "1.4 g" },
+      { "text": "14 g" },
+      { "text": "1400 g" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": ["If 300% of a number is 900, find 25% of it.<br> Student A says the answer is 75.<br> Student B says the answer is 750.<br> Who is correct?"],
+    "options": [
+      { "text": "Only Student A" },
+      { "text": "Only Student B" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["If 60% of a number is 150, determine 30% of it.<br> Student A says the answer is 75.<br> Student B says the answer is 7.5<br> Who is correct?"],
+    "options": [
+      { "text": "Only Student A" },
+      { "text": "Only Student B" },
+      { "text": "Both are correct" },
+      { "text": "Neither is correct" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Find 8% of 50% of 500.<br><Answer:______"],
+    "input": [""],
+    "answer": ["20"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["Determine 90% of 35% of 1000.<br><Answer:______"],
+    "input": [""],
+    "answer": ["315"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["Work out 25% of 80% of 600.<br><Answer:______"],
+    "input": [""],
+    "answer": ["120"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["State 50% of 45% of 400.<br><Answer:______"],
+    "input": [""],
+    "answer": ["90"]
+  }
+
+      ]
+    }
+  ]
+}
